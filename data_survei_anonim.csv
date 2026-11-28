@@ -1,0 +1,62 @@
+"angkatan","prodi","ai","frekuensi","tujuan","X1_1","X1_2","X1_3","X2_1","X2_2","X2_3","X3_1","X3_2","X3_3","Y1","Y2","Y3"
+"2026","Informatika","ChatGPT","Setiap hari","Tugas",3,3,4,4,4,5,4,4,4,4,4,4
+"2026","Informatika","Claude","Beberapa kali","Tugas",3,4,3,4,5,5,4,4,4,3,3,4
+"2026","Informatika","Claude","Setiap hari","Keperluan harian",4,5,5,5,5,5,5,5,5,4,5,4
+"2026","Informatika","Gemini","Beberapa kali","Tugas",2,3,3,3,4,4,3,3,3,3,3,3
+"2026","Informatika","ChatGPT","Setiap hari","Keperluan harian",5,4,3,3,3,3,3,3,3,2,3,2
+"2026","Informatika","Gemini","Setiap hari","Keperluan harian",5,4,4,4,5,5,4,3,3,4,4,4
+"2026","Informatika","ChatGPT","Setiap hari","Tugas",4,4,4,3,4,3,3,3,3,3,3,3
+"2026","Informatika","ChatGPT","Beberapa kali","Coding",4,3,4,4,4,3,4,5,4,5,4,4
+"2026","Informatika","Claude","Beberapa kali","Keperluan harian",3,5,3,4,4,5,4,4,4,4,4,4
+"2026","Informatika","Gemini","Setiap hari","Keperluan harian",3,4,4,4,3,4,3,2,4,3,3,4
+"2026","Informatika","Gemini","Setiap hari","Coding",5,4,4,5,5,5,2,2,3,4,4,3
+"2026","Informatika","ChatGPT","Setiap hari","Coding",2,3,3,5,5,5,3,4,4,5,5,5
+"2026","Informatika","Gemini","Setiap hari","Keperluan harian",3,4,4,5,5,5,5,5,5,5,5,5
+"2026","Informatika","Claude","Beberapa kali","Tugas",4,3,4,4,4,4,3,4,3,3,3,3
+"2024","Informatika","Claude","Setiap hari","Lainnya",4,3,3,3,4,3,2,2,4,3,2,2
+"2026","Informatika","Claude","Beberapa kali","Tugas",3,4,4,4,4,5,4,4,4,5,4,3
+"2026","Teknik Industri","Gemini","Setiap hari","Tugas",3,3,3,3,4,4,4,4,4,4,5,4
+"2026","Teknik Mesin","ChatGPT","Setiap hari","Tugas",4,3,3,4,4,5,4,4,4,4,4,4
+"2026","Teknik Elektro","Claude","Beberapa kali","Tugas",4,5,4,5,5,4,5,5,5,4,4,4
+"2026","Informatika","Claude","Jarang","Tugas",5,4,4,4,4,5,5,4,4,4,4,5
+"2026","Teknik Kimia","Claude","Beberapa kali","Tugas",4,5,4,5,5,5,4,5,4,5,5,5
+"2026","Teknik Elektro","Claude","Beberapa kali","Lainnya",3,2,2,4,4,4,4,3,4,5,5,3
+"2026","Informatika","ChatGPT","Beberapa kali","Tugas",2,3,2,3,3,4,3,3,3,3,3,3
+"2026","Teknik Kimia","ChatGPT","Setiap hari","Tugas",3,3,4,4,4,4,2,3,3,3,3,3
+"2026","Informatika","ChatGPT","Beberapa kali","Tugas",4,5,4,4,4,5,3,3,4,3,3,2
+"2026","Informatika","ChatGPT","Setiap hari","Keperluan harian",4,4,4,5,5,4,3,5,5,5,4,4
+"2026","Teknik Mesin","Gemini","Setiap hari","Tugas",4,3,3,4,5,5,4,4,5,5,5,5
+"2026","Teknik Elektro","Claude","Jarang","Tugas",3,4,4,5,5,5,4,5,4,4,4,4
+"2026","Informatika","Gemini","Setiap hari","Coding",3,3,3,3,3,4,4,4,4,4,4,4
+"2026","Teknik Elektro","Claude","Beberapa kali","Tugas",3,4,3,5,4,5,5,5,5,5,5,4
+"2026","Teknik Kimia","ChatGPT","Beberapa kali","Tugas",4,3,3,5,3,5,5,4,4,4,5,4
+"2026","Informatika","Gemini","Beberapa kali","Coding",3,3,4,4,3,3,4,4,3,4,3,4
+"2026","Informatika","ChatGPT","Setiap hari","Keperluan harian",5,4,5,5,4,4,5,4,5,4,4,4
+"2026","Teknik Elektro","Gemini","Setiap hari","Keperluan harian",3,3,4,3,3,5,3,3,3,4,3,3
+"2026","Teknik Mesin","ChatGPT","Beberapa kali","Tugas",3,3,3,3,3,4,4,5,4,4,3,3
+"2026","Informatika","Gemini","Setiap hari","Tugas",4,3,3,5,3,4,5,5,5,4,5,4
+"2026","Informatika","ChatGPT","Beberapa kali","Tugas",3,4,4,4,4,5,4,5,4,4,4,4
+"2026","Teknik Sipil","ChatGPT","Setiap hari","Tugas",1,1,1,4,4,3,4,3,4,4,4,4
+"2026","Informatika","ChatGPT","Beberapa kali","Tugas",3,3,3,3,4,3,3,4,4,3,3,4
+"2026","Informatika","Gemini","Beberapa kali","Tugas",2,3,3,5,5,5,4,5,5,5,5,4
+"2026","Informatika","ChatGPT","Beberapa kali","Coding",3,4,4,4,4,5,4,4,3,3,4,4
+"2026","Teknik Kimia","ChatGPT","Beberapa kali","Keperluan harian",3,1,2,3,3,3,4,4,4,3,4,4
+"2026","Teknik Mesin","Claude","Beberapa kali","Lainnya",5,4,5,4,5,5,5,5,3,4,4,5
+"2025","Informatika","Gemini","Setiap hari","Lainnya",2,4,4,4,4,3,4,4,3,4,4,4
+"2025","Informatika","ChatGPT","Setiap hari","Tugas",4,5,5,5,4,4,5,5,5,5,5,4
+"2025","Informatika","ChatGPT","Setiap hari","Keperluan harian",2,3,3,4,4,4,4,4,4,4,4,3
+"2025","Informatika","Gemini","Setiap hari","Coding",3,4,4,5,5,5,4,4,4,5,4,4
+"2025","Informatika","ChatGPT","Setiap hari","Keperluan harian",3,4,3,4,4,3,5,4,4,4,4,3
+"2025","Informatika","ChatGPT","Setiap hari","Tugas",3,4,4,5,5,5,5,5,5,4,5,4
+"2026","Informatika","ChatGPT","Beberapa kali","Tugas",4,3,4,5,5,5,4,4,4,5,5,4
+"2025","Informatika","Gemini","Beberapa kali","Coding",2,2,3,4,4,4,3,4,4,4,4,5
+"2025","Informatika","Gemini","Beberapa kali","Tugas",3,4,4,3,3,4,3,4,4,2,3,3
+"2026","Informatika","Claude","Beberapa kali","Tugas",3,4,4,4,4,5,4,5,4,4,3,4
+"2026","Informatika","ChatGPT","Setiap hari","Keperluan harian",3,2,3,3,3,3,3,3,3,3,4,4
+"2026","Informatika","Claude","Setiap hari","Tugas",4,4,5,3,4,3,4,4,4,4,3,3
+"2026","Teknik Kimia","Gemini","Beberapa kali","Tugas",3,4,4,3,4,3,4,5,4,4,4,4
+"2026","Teknik Kimia","Gemini","Setiap hari","Keperluan harian",4,4,4,5,5,5,5,4,5,5,5,5
+"2026","Informatika","Lainnya","Setiap hari","Keperluan harian",3,3,3,4,3,2,4,4,4,3,4,4
+"2026","Teknik Mesin","Claude","Setiap hari","Keperluan harian",4,4,5,4,4,3,4,3,3,4,3,4
+"2026","Informatika","Claude","Setiap hari","Keperluan harian",4,5,5,5,5,5,5,4,5,5,5,4
+"2026","Teknik Industri","ChatGPT","Beberapa kali","Keperluan harian",4,4,4,3,3,2,3,3,3,3,3,2
