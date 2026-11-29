@@ -103,7 +103,7 @@ Model meleset sekitar 0,4 poin pada skala 1 sampai 5 dan lebih akurat daripada m
 ```
 .
 ├── README.md
-├── kuesioner.pdf              kuesioner yang disebarkan
+├── KuesionerPemahamanAi.pdf              kuesioner yang disebarkan
 ├── data_survei_anonim.csv     jawaban 61 responden, tanpa email
 ├── analisis_pemahaman_ai.R    kode analisis
 └── hasil/
