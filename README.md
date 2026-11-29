@@ -23,7 +23,7 @@ Hipotesis yang diuji pada taraf signifikansi 5%:
 
 ## Data
 
-Data dikumpulkan lewat kuesioner online (Google Form) pada [isi tanggal pengumpulan]. Sebanyak 61 mahasiswa Fakultas Teknik mengisi, dan seluruhnya menyatakan bersedia datanya dipakai. Tidak ada jawaban ganda dan tidak ada sel kosong, jadi semua responden dianalisis.
+Data dikumpulkan lewat kuesioner online (Google Form) pada [26 November 2026]. Sebanyak 61 mahasiswa Fakultas Teknik mengisi, dan seluruhnya menyatakan bersedia datanya dipakai. Tidak ada jawaban ganda dan tidak ada sel kosong, jadi semua responden dianalisis.
 
 Profil responden: 85,2% angkatan 2026 dan 68,9% dari Informatika. Sisanya dari Teknik Kimia (9,8%), Teknik Mesin (8,2%), Teknik Elektro (8,2%), Teknik Industri (3,3%), dan Teknik Sipil (1,6%). Sebanyak 52,5% memakai AI setiap hari. AI yang paling sering dipakai adalah ChatGPT (41,0%), disusul Gemini (29,5%) dan Claude (27,9%).
 
@@ -94,6 +94,9 @@ Model meleset sekitar 0,4 poin pada skala 1 sampai 5 dan lebih akurat daripada m
 - Tiap variabel hanya diukur dengan 3 butir.
 - Data uji hanya 12 responden, sehingga RMSE data uji kurang stabil.
 - Responden dijaring lewat penyebaran form, bukan pengambilan sampel acak.
+- Skor rata-rata butir Likert diperlakukan sebagai data interval, praktik yang umum tetapi tetap sebuah asumsi. Korelasi Spearman dilaporkan sebagai pembanding.
+- Semua variabel diisi oleh responden yang sama dalam satu kuesioner, sehingga sebagian hubungan bisa muncul karena cara menjawab, bukan karena hubungan yang sebenarnya.
+- Responden tidak diurutkan menurut waktu secara bermakna, sehingga uji autokorelasi (Breusch-Godfrey, Durbin-Watson) dilaporkan untuk melengkapi lima uji asumsi, dan tidak banyak menambah informasi pada data survei seperti ini.
 
 ## Isi repositori
 
@@ -119,7 +122,7 @@ Kolom `data_survei_anonim.csv`: lima kolom profil responden (`angkatan`, `prodi`
 
 ## Cara menjalankan ulang
 
-Dibutuhkan R (versi yang kami pakai: [isi hasil `R version 4.6.1 (2026-06-24 ucrt)`]) dan dua paket:
+Dibutuhkan R (versi yang kami pakai: `R version 4.6.1 (2026-06-24 ucrt)` ) dan dua paket:
 
 ```r
 install.packages(c("lmtest", "car"))
@@ -138,10 +141,10 @@ Karena data mentah tidak ada di repositori, skrip otomatis memakai `data_survei_
 
 | Nama                   | NIM          |
 | ---------------------- | ------------ |
-| [Syahril Amri]         | [3337260021] |
-| [Galang Adi Apriyanto] | [3337260110] |
-| [Fathar Razza Adam]    | [3337260052] |
-| [Arsya Faiz Al Hasby]  | [3337260135] |
-| [Muhammad Dandi]       | [3337260156] |
+| Syahril Amri         | 3337260021 |
+| Galang Adi Apriyanto | 3337260110 |
+| Fathar Razza Adam    | 3337260052 |
+| Arsya Faiz Al Hasby  | 3337260135 |
+| Muhammad Dandi Gazali| 3337260156 |
 
 Dosen pengampu: Ferdian Bangkit Wijaya, S.Stat., M.Si. dan Miftahus Sholihin, M.Si.
