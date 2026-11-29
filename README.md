@@ -119,7 +119,7 @@ Kolom `data_survei_anonim.csv`: lima kolom profil responden (`angkatan`, `prodi`
 
 ## Cara menjalankan ulang
 
-Dibutuhkan R (versi yang kami pakai: [isi hasil `R.version.string`]) dan dua paket:
+Dibutuhkan R (versi yang kami pakai: [isi hasil `R version 4.6.1 (2026-06-24 ucrt)`]) dan dua paket:
 
 ```r
 install.packages(c("lmtest", "car"))
